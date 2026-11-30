@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-23T17:43:56.947283+00:00",
+  "generated_at": "2026-11-30T18:47:18.800096+00:00",
   "n_forecasts": 24,
-  "n_history_rows": 2158,
+  "n_history_rows": 2162,
   "failed_tickers": [],
   "stale_sources": {
     "prices": false,
@@ -9,7 +9,7 @@
     "factors": false
   },
   "versions": {
-    "pandas": "3.1.1",
+    "pandas": "3.1.2",
     "lightgbm": "4.7.0",
     "arch": "8.0.0",
     "stockpred": "0.1.0"
